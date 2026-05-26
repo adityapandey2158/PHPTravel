@@ -1,0 +1,9 @@
+<extentreports>
+    <configuration>
+        <theme>standard</theme>
+        <documentTitle>PHPTravels Automation Report</documentTitle>
+        <reportName>Automation Execution Report</reportName>
+        <encoding>utf-8</encoding>
+        <timelineEnabled>true</timelineEnabled>
+    </configuration>
+</extentreports>
